@@ -1,0 +1,23 @@
+# Pastas de saída do compilador
+Info/
+Win32/
+Win64/
+
+# Histórico e recuperação do IDE
+__history/
+__recovery/
+
+# Arquivos temporários do IDE
+*.dproj.local
+*.identcache
+*.local
+*.dsk
+*.stat
+*.tvsconfig
+
+# Compilados
+*.dcu
+*.exe
+*.map
+*.drc
+
