@@ -40,6 +40,7 @@ Ao concluir este exercício, você terá praticado:
 └── Tests/
     ├── HelloWorld_Tests.dpr
     ├── HelloWorld_Tests.dproj
+    ├── HelloWorld_Tests.res
     ├── TestHelloWorld.pas
     ├── uPrincipal.pas
     └── uPrincipal.dfm
